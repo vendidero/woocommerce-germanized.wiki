@@ -19,15 +19,15 @@ To install Germanized on your WordPress installation, you need to decide whether
 In your terminal:
 
 1. Go to the WordPress plugins directory:
-`$ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/`
+* `$ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/`
 
 2. Clone the repository:
 
-If cloning WooCommerce repository:
-`$ git clone git@github.com:vendidero/woocommerce-germanized.git`
+* If cloning WooCommerce repository:
+* `$ git clone git@github.com:vendidero/woocommerce-germanized.git`
 
-If cloning your own fork replace USER_NAME with your GitHub username:
-`$ git clone git@github.com:USER_NAME/woocommerce-germanized.git`
+* If cloning your own fork replace USER_NAME with your GitHub username:
+* `$ git clone git@github.com:USER_NAME/woocommerce-germanized.git`
 
 ## Install dependencies and generate assets
 
