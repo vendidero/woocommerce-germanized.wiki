@@ -22,8 +22,10 @@ In your terminal:
 `$ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/`
 
 2. Clone the repository:
+
 If cloning WooCommerce repository:
 `$ git clone git@github.com:vendidero/woocommerce-germanized.git`
+
 If cloning your own fork replace USER_NAME with your GitHub username:
 `$ git clone git@github.com:USER_NAME/woocommerce-germanized.git`
 
@@ -31,11 +33,11 @@ If cloning your own fork replace USER_NAME with your GitHub username:
 
 To install Germanized dependencies (this includes some functionality such as WooCommerce Trusted Shops that are developed as separate projects and Grunt that is used to generated minified versions of the SCSS and JS files):
 
-´´´
+```
 $ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/woocommerce-germanized
 $ npm install
 $ composer install
-´´´
+```
 
 To automatically rebuild the assets whenever a JS or SCSS file is modified run:
 
