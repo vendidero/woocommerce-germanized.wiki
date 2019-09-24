@@ -1,0 +1,1 @@
+Howdy! The Germanized for WooCommerce Wiki is where we place our **developer focused documentation** for the Germanized project. See the links on the right side of the page to navigate!
