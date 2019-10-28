@@ -4,8 +4,8 @@ Template files can be found within the `/woocommerce-germanized/templates/` dire
 
 ### Overriding a template
 
-To override one of the templates added by Germanized within your (child-) theme copy the file located at wp-content/plugins/woocommerce-germanized/templates/ to your theme folder under wp-content/themes/my-child-theme/woocommerce-germanized/. 
+To override one of the templates added by Germanized within your (child-) theme copy the file located at `wp-content/plugins/woocommerce-germanized/templates/` to your theme folder under `wp-content/themes/my-child-theme/woocommerce-germanized/`. 
 
-**Example:** Copy the file wp-content/plugins/woocommerce-germanized/templates/emails/customer-paid-for-order.php to your theme wp-content/themes/my-child-theme/woocommerce-germanized/emails/customer-paid-for-order.php. 
+**Example:** Copy the file `wp-content/plugins/woocommerce-germanized/templates/emails/customer-paid-for-order.php` to your theme `wp-content/themes/my-child-theme/woocommerce-germanized/emails/customer-paid-for-order.php`. 
 
 Germanized will now load the overridden template from your theme folder. From time to time Germanized may update the templates. You'll receive a notice within your admin panel. To update overridden templates you should backup the template file and copy the new version from the plugin folder to your theme and add your adjustments accordingly.
